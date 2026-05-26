@@ -7,7 +7,11 @@ node_modules/
 dist/
 .vite/
 
-# Local tools
+# Local tools and skills
+tool/
+tools/
+skill/
+skills/
 tools/*.zip
 
 # IDE
